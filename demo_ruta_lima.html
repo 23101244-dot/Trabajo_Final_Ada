@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_bea641ebf8507ae766af84bc7cc4c662 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_bea641ebf8507ae766af84bc7cc4c662" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_bea641ebf8507ae766af84bc7cc4c662 = L.map(
+                "map_bea641ebf8507ae766af84bc7cc4c662",
+                {
+                    center: [-12.1008704, -76.9685229],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_b1898c3d0328a11286a980669c2c9f4c = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b1898c3d0328a11286a980669c2c9f4c.addTo(map_bea641ebf8507ae766af84bc7cc4c662);
+        
+    
+            var poly_line_bd299ca085a4e3ca68eb89099a3175bc = L.polyline(
+                [[-12.1001474, -76.969627], [-12.1009034, -76.9699289], [-12.1030053, -76.9707247], [-12.1032585, -76.970692], [-12.1035479, -76.9704465], [-12.1036895, -76.970164], [-12.1037077, -76.9688692], [-12.1038465, -76.9683239], [-12.1041503, -76.967532], [-12.1042379, -76.9673036], [-12.1045163, -76.9665778], [-12.1048438, -76.965711], [-12.1050388, -76.9655459], [-12.1050571, -76.9655397], [-12.1051468, -76.9654247], [-12.1051459, -76.9653715], [-12.1050819, -76.9652752], [-12.1050242, -76.9652528], [-12.1046121, -76.9646577], [-12.1055669, -76.9639431], [-12.1053384, -76.9636177], [-12.1050422, -76.9631961], [-12.1060077, -76.9624809], [-12.1055041, -76.9617514], [-12.1072921, -76.9604094], [-12.1061604, -76.9599204]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 6}
+            ).addTo(map_bea641ebf8507ae766af84bc7cc4c662);
+        
+    
+        var popup_7671b92e7f6258cfcb09ce07c2c7119a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_64bfcb195417b674a320d715ff7f7bd5 = $(`<div id="html_64bfcb195417b674a320d715ff7f7bd5" style="width: 100.0%; height: 100.0%;">     <b>Información de Ruta:</b><br>     Distancia Total: 1.95 km<br>     Nodos en la Ruta: 26     </div>`)[0];
+                popup_7671b92e7f6258cfcb09ce07c2c7119a.setContent(html_64bfcb195417b674a320d715ff7f7bd5);
+            
+        
+
+        poly_line_bd299ca085a4e3ca68eb89099a3175bc.bindPopup(popup_7671b92e7f6258cfcb09ce07c2c7119a)
+        ;
+
+        
+    
+    
+            var marker_a52bc89e6ad441c83773035d75182ab7 = L.marker(
+                [-12.1008704, -76.9685229],
+                {
+}
+            ).addTo(map_bea641ebf8507ae766af84bc7cc4c662);
+        
+    
+            var icon_26d2ea1be06ff42133e62471f80eecc8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "play",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_878b42404106cada18538b52c1c258b7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a4ef927c1bfb72d00bf6ca07e389a55e = $(`<div id="html_a4ef927c1bfb72d00bf6ca07e389a55e" style="width: 100.0%; height: 100.0%;"><b>INICIO:</b> Embajada de Estados Unidos, Lima</div>`)[0];
+                popup_878b42404106cada18538b52c1c258b7.setContent(html_a4ef927c1bfb72d00bf6ca07e389a55e);
+            
+        
+
+        marker_a52bc89e6ad441c83773035d75182ab7.bindPopup(popup_878b42404106cada18538b52c1c258b7)
+        ;
+
+        
+    
+    
+                marker_a52bc89e6ad441c83773035d75182ab7.setIcon(icon_26d2ea1be06ff42133e62471f80eecc8);
+            
+    
+            var marker_661f8a8ec78a5702576416c159ac917a = L.marker(
+                [-12.105663, -76.9606508],
+                {
+}
+            ).addTo(map_bea641ebf8507ae766af84bc7cc4c662);
+        
+    
+            var icon_c0811faa77d9ad9c2ed29aaf187e6ee2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "stop",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c4c4df970a12980c87d329fe5a25d19e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b76ee583ad529493b5030f102001db88 = $(`<div id="html_b76ee583ad529493b5030f102001db88" style="width: 100.0%; height: 100.0%;"><b>FIN:</b> Universidad Esan, Lima<br><br><b>Métricas:</b><br>1.95 km<br>26 nodos</div>`)[0];
+                popup_c4c4df970a12980c87d329fe5a25d19e.setContent(html_b76ee583ad529493b5030f102001db88);
+            
+        
+
+        marker_661f8a8ec78a5702576416c159ac917a.bindPopup(popup_c4c4df970a12980c87d329fe5a25d19e)
+        ;
+
+        
+    
+    
+                marker_661f8a8ec78a5702576416c159ac917a.setIcon(icon_c0811faa77d9ad9c2ed29aaf187e6ee2);
+            
+</script>
+</html>
