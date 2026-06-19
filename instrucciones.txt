@@ -1,0 +1,16 @@
+# GUÍA DE COMPILACIÓN Y CONFIGURACIÓN DEL PROYECTO
+
+Antes de ejecutar el proyecto, sigue estos pasos obligatorios para que el código funcione correctamente:
+
+### Paso 1: Juntar el archivo pesado (.graphml)
+Debido al límite de tamaño de GitHub, el archivo 'lima_metropolitana.graphml' no está en el repositorio web. Para agregarlo:
+1. Descarga la carpeta zipeada (.zip) que se envió por el grupo.
+2. Descomprime la carpeta en tu computadora.
+3. Copia el archivo 'lima_metropolitana.graphml' y arrástralo directamente dentro de VS Code (o el explorador de archivos), soltándolo en la carpeta principal del proyecto, justo al lado (a la par) de los archivos de código principal.
+
+### Paso 2: Instalar las librerías necesarias
+Abre una terminal en VS Code y ejecuta el siguiente comando para instalar las dependencias:
+pip install osmnx folium scikit-learn matplotlib
+
+### Paso 3: Compilar y Ejecutar
+Una vez que el archivo 'lima_metropolitana.graphml' esté en la raíz del proyecto junto a los demás códigos y las librerías estén instaladas, ya puedes compilar y correr el trabajo normalmente.
